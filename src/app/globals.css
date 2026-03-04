@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-frog-cream text-frog-charcoal font-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-frog-green text-white px-5 py-2.5 rounded-lg font-sans font-medium text-sm
+           hover:bg-frog-green-dark transition-colors duration-200 inline-flex items-center gap-2;
+  }
+
+  .btn-secondary {
+    @apply bg-frog-cream-dark text-frog-green border border-frog-green px-5 py-2.5 rounded-lg
+           font-sans font-medium text-sm hover:bg-frog-green hover:text-white transition-colors duration-200
+           inline-flex items-center gap-2;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-frog-cream-dark overflow-hidden
+           hover:shadow-md transition-shadow duration-200;
+  }
+
+  .tag {
+    @apply inline-block bg-frog-cream-dark text-frog-green-dark text-xs font-sans font-medium
+           px-2.5 py-1 rounded-full;
+  }
+
+  .section-title {
+    @apply font-display text-3xl md:text-4xl text-frog-green-dark mb-2;
+  }
+
+  .section-subtitle {
+    @apply font-sans text-frog-muted text-base mb-8;
+  }
+}
